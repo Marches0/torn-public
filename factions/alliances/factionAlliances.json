@@ -55,18 +55,8 @@
         },
         {
           "name": "Valhalla - Barna",
-          "children": [
-            {
-              "name": "Valhalla - Barna",
-              "id": 38668,
-              "children": []
-            },
-            {
-              "name": "Valhalla - Laekna",
-              "id": 49090,
-              "children": []
-            }
-          ]
+          "id": 38668,
+          "children": []
         }
       ]
     },
@@ -1029,6 +1019,11 @@
           "children": []
         },
         {
+          "name": "NERV HQ",
+          "id": 15222,
+          "children": []
+        },
+        {
           "name": "NNGO",
           "id": 8537,
           "children": []
@@ -1064,11 +1059,6 @@
             {
               "name": "Evolution",
               "id": 366,
-              "children": []
-            },
-            {
-              "name": "Ionization",
-              "id": 15222,
               "children": []
             },
             {
@@ -1362,11 +1352,6 @@
           "name": "Unchained",
           "children": [
             {
-              "name": "Unchained Basilisk",
-              "id": 50553,
-              "children": []
-            },
-            {
               "name": "Unchained Hydra",
               "id": 39226,
               "children": []
@@ -1649,19 +1634,9 @@
           "children": []
         },
         {
-          "name": "Legitimate",
-          "children": [
-            {
-              "name": "Legitimate Business",
-              "id": 9305,
-              "children": []
-            },
-            {
-              "name": "Legitimate Remnants",
-              "id": 10296,
-              "children": []
-            }
-          ]
+          "name": "Legitimate Business",
+          "id": 9305,
+          "children": []
         },
         {
           "name": "MORTAL LEGENDS",
