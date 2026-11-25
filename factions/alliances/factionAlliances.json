@@ -1230,8 +1230,18 @@
         },
         {
           "name": "Sentinels",
-          "id": 40334,
-          "children": []
+          "children": [
+            {
+              "name": "Sentinel Revival Korps",
+              "id": 50502,
+              "children": []
+            },
+            {
+              "name": "Sentinels",
+              "id": 40334,
+              "children": []
+            }
+          ]
         },
         {
           "name": "SMTH",
@@ -1676,11 +1686,6 @@
         {
           "name": "OverWatch",
           "id": 9517,
-          "children": []
-        },
-        {
-          "name": "R.O.S.E",
-          "id": 50502,
           "children": []
         },
         {
