@@ -647,11 +647,6 @@
           "name": "Winter is Coming",
           "children": [
             {
-              "name": "Anonymous",
-              "id": 18477,
-              "children": []
-            },
-            {
               "name": "The Night’s Watch",
               "id": 42650,
               "children": []
@@ -1005,6 +1000,16 @@
               "name": "The Black Hand of Monarch",
               "id": 9100,
               "children": []
+            },
+            {
+              "name": "The Hangover",
+              "id": 9370,
+              "children": []
+            },
+            {
+              "name": "The Monarch Hangout",
+              "id": 41853,
+              "children": []
             }
           ]
         },
@@ -1314,21 +1319,6 @@
             {
               "name": "The Brotherhood of Light",
               "id": 17924,
-              "children": []
-            }
-          ]
-        },
-        {
-          "name": "The Hangout",
-          "children": [
-            {
-              "name": "The Hangout",
-              "id": 41853,
-              "children": []
-            },
-            {
-              "name": "The Hangover",
-              "id": 9370,
               "children": []
             }
           ]
