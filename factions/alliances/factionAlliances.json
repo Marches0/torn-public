@@ -1262,7 +1262,7 @@
               "children": []
             },
             {
-              "name": "SMTH - High Pressure",
+              "name": "SMTH - Heretic Patriots",
               "id": 2095,
               "children": []
             },
@@ -1525,11 +1525,6 @@
               "name": "7DS*: Sloth",
               "id": 52040,
               "children": []
-            },
-            {
-              "name": "7DS*: Wrath",
-              "id": 49384,
-              "children": []
             }
           ]
         },
@@ -1606,6 +1601,11 @@
         {
           "name": "Crime Syndicate",
           "id": 43325,
+          "children": []
+        },
+        {
+          "name": "Death From Above",
+          "id": 11782,
           "children": []
         },
         {
