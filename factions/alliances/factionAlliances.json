@@ -824,11 +824,6 @@
           ]
         },
         {
-          "name": "Droogs",
-          "id": 11522,
-          "children": []
-        },
-        {
           "name": "FLATLINE",
           "children": [
             {
@@ -872,6 +867,26 @@
           "name": "Good Guys",
           "id": 39549,
           "children": []
+        },
+        {
+          "name": "Grim Reapers",
+          "children": [
+            {
+              "name": "Grim Reapers",
+              "id": 46588,
+              "children": []
+            },
+            {
+              "name": "Grim Reapers Lost Souls",
+              "id": 48586,
+              "children": []
+            },
+            {
+              "name": "Grim Reapers Resurrection",
+              "id": 53280,
+              "children": []
+            }
+          ]
         },
         {
           "name": "Halos",
@@ -919,9 +934,19 @@
           ]
         },
         {
-          "name": "Infernum Perdition",
-          "id": 11131,
-          "children": []
+          "name": "Infernum",
+          "children": [
+            {
+              "name": "INF-WakingTheFallen",
+              "id": 55135,
+              "children": []
+            },
+            {
+              "name": "Infernum Perdition",
+              "id": 11131,
+              "children": []
+            }
+          ]
         },
         {
           "name": "Materia",
@@ -1019,14 +1044,19 @@
           "children": []
         },
         {
-          "name": "NERV HQ",
-          "id": 15222,
-          "children": []
-        },
-        {
           "name": "NNGO",
-          "id": 8537,
-          "children": []
+          "children": [
+            {
+              "name": "NNGO",
+              "id": 8537,
+              "children": []
+            },
+            {
+              "name": "NNGO Underworld",
+              "id": 22691,
+              "children": []
+            }
+          ]
         },
         {
           "name": "Nub Army",
@@ -1059,6 +1089,11 @@
             {
               "name": "Evolution",
               "id": 366,
+              "children": []
+            },
+            {
+              "name": "NERV HQ",
+              "id": 15222,
               "children": []
             },
             {
@@ -1364,11 +1399,6 @@
           ]
         },
         {
-          "name": "Unicorn Apocalypse",
-          "id": 51559,
-          "children": []
-        },
-        {
           "name": "Unity",
           "id": 9110,
           "children": []
@@ -1379,6 +1409,11 @@
             {
               "name": "Gladiators",
               "id": 49147,
+              "children": []
+            },
+            {
+              "name": "Praxis",
+              "id": 54200,
               "children": []
             },
             {
@@ -1425,8 +1460,18 @@
         },
         {
           "name": "Wild Guardians",
-          "id": 13421,
-          "children": []
+          "children": [
+            {
+              "name": "Guardians of the Monolith",
+              "id": 51089,
+              "children": []
+            },
+            {
+              "name": "Wild Guardians",
+              "id": 13421,
+              "children": []
+            }
+          ]
         },
         {
           "name": "WIT",
@@ -1434,6 +1479,11 @@
             {
               "name": "WIT-Horizon",
               "id": 41363,
+              "children": []
+            },
+            {
+              "name": "WIT-Legends",
+              "id": 50276,
               "children": []
             },
             {
@@ -1622,6 +1672,21 @@
           "name": "Howler's Haven",
           "id": 8205,
           "children": []
+        },
+        {
+          "name": "Impulse",
+          "children": [
+            {
+              "name": "Impulse",
+              "id": 33783,
+              "children": []
+            },
+            {
+              "name": "Impulse 13!",
+              "id": 8811,
+              "children": []
+            }
+          ]
         },
         {
           "name": "Knights Radiant",
